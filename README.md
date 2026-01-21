@@ -52,7 +52,7 @@ To run the project locally:
 
 Clone the repository:
 
-git clone https://github.com/YOUR_USERNAME/tejidos-ross-site.git
+git clone https://github.com/ce-melendez/tejidos-ross-site.git
 
 
 Open the folder:
